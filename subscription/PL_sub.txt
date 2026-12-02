@@ -16,4 +16,5 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&f
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&packetEncoding=xudp&sni=31tawwo0.virtual-network.lol&fp=firefox&flow=xtls-rprx-vision&encryption=none
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?security=tls&type=tcp&sni=31tawwo0.virtual-network.lol&fp=chrome&flow=xtls-rprx-vision&encryption=none
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?sni=31tawwo0.virtual-network.lol&fp=firefox&security=tls&type=tcp&flow=xtls-rprx-vision
+vless://352a250d-080b-47b5-b7db-f9f8fa31c551@leviko-pl3691.shopingggg.ir:443?security=tls&encryption=none&insecure=0&headerType=&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=31tawwo0.virtual-network.lol
 vless://394f6981-a782-4779-9a85-e6cf22935d93@pl1.fromblancwithlove.com:8443?encryption=none&security=tls&alpn=h2&type=tcp&headerType=none

@@ -1,1 +1,1 @@
-vless://489f1717-d3c7-4940-ad68-bdbdbab857f4@181.36.229.212:443?encryption=none&fp=firefox&host=x.m-90.xyz&path=t.me/TEAMNETGRATISCOL&security=tls&sni=x.m-90.xyz&type=ws
+vless://4859c235-2530-4062-9a0b-ea859cbbf861@181.36.229.212:443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560
