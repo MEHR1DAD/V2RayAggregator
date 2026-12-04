@@ -66,9 +66,6 @@ vless://401374e6-df77-41fb-f638-dad8184f175b@89.116.180.248:443/?type=grpc&encry
 vless://401374e6-df77-41fb-f638-dad8184f175b@89.116.180.248:443?alpn=h2&encryption=none&security=tls&sni=pqh23v4.hiddendom.shop&type=grpc
 vless://401374e6-df77-41fb-f638-dad8184f175b@89.116.180.248:443?security=tls&sni=pqh23v4.hiddendom.shop&alpn=h2&type=grpc&encryption=none
 vless://401374e6-df77-41fb-f638-dad8184f175b@89.116.180.248:443?security=tls&sni=pqh23v4.hiddendom.shop&type=grpc&alpn=h2
-vless://defca4fe-8922-40e6-8544-046b44ad2b4c@5.1.40.51:2083?encryption=none&security=tls&sni=onecloudstream.com&fp=firefox&alpn=http%2F1.1&type=ws&path=%2Fvless-ws
-vless://defca4fe-8922-40e6-8544-046b44ad2b4c@5.1.40.51:2083?encryption=none&security=tls&sni=onecloudstream.com&fp=firefox&type=ws&path=%2Fvless-ws
-vless://defca4fe-8922-40e6-8544-046b44ad2b4c@5.1.40.51:2083?encryption=none&security=tls&sni=onecloudstream.com&type=ws&path=%2Fvless-ws
 vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@45.153.7.213:8880/?type=ws&encryption=none&flow=&host=jp.laoyoutiao.link
 vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@86.38.214.156:8880?allowInsecure=0&sni=Telegram-channel-WangCai2&type=ws&host=kjgx.laoyoutiao.link&path=/TelegramU0001F1E8U0001F1F3 @WangCai2 /?ed=2560
 vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@86.38.214.20:8880?sni=us.laoyoutiao.link&type=ws&host=us.laoyoutiao.link&path=/TelegramU0001F1E8U0001F1F3&allowInsecure=0
