@@ -1,1 +1,1 @@
-vless://1f619326-cd93-4d6b-aebe-e0b5f8831d02@nl6.unlockvpn.online:8445?path=/api/v1/devices/e1971f0b19/telemetry&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=nl6.unlockvpn.online
+vless://33f55480-faf0-4b48-b8b9-e1c04efd4f17@151.123.187.195:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=ai-coding.blue-orchard.org
