@@ -1,6 +1,3 @@
-vless://0132166f-e702-48ed-a9e7-b07af768faf8@154.197.75.251:8880?encryption=none&host=cf.d3z.net&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3&security=none&type=ws
-vless://0132166f-e702-48ed-a9e7-b07af768faf8@154.197.75.251:8880?sni=Telegram-channel-WangCai2&type=ws&host=cf.d3z.net&path=/Telegram🇨🇳&allowInsecure=0
-vless://0132166f-e702-48ed-a9e7-b07af768faf8@154.218.15.251:8880?sni=Telegram-channel-WangCai2&type=ws&host=cf.d3z.net&path=/Telegram🇨🇳&allowInsecure=0
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?alpn=h2&encryption=none&fp=chrome&mode=auto&path=%2F&security=tls&sni=0a6d793d.ferrin.uk&type=xhttp
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?encryption=none&security=tls&sni=0a6d793d.ferrin.uk&fp=chrome&alpn=h2&type=xhttp&path=%2F&mode=auto
 vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=0a6d793d.ferrin.uk
@@ -9,10 +6,6 @@ vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&security
 vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=api-v1-6b186820.sirius.com.de&type=tcp
 vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=api-v1-6b186820.sirius.com.de&type=tcp
 vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=api-v1-6b186820.sirius.com.de&type=tcp
-vless://401374e6-df77-41fb-f638-dad8184f175b@154.197.64.43:443?security=tls&sni=pqh24v3.hiddendom.shop&type=grpc&host=pqh24v3.hiddendom.shop&alpn=h2
-vless://401374e6-df77-41fb-f638-dad8184f175b@154.218.15.238:443?security=tls&alpn=h2&encryption=none&type=grpc&sni=pqh23v4.hiddendom.shop
-vless://401374e6-df77-41fb-f638-dad8184f175b@154.218.15.238:443?security=tls&sni=pqh23v4.hiddendom.shop&type=grpc&alpn=h2
-vless://401374e6-df77-41fb-f638-dad8184f175b@154.218.15.238:443?security=tls&sni=pqh23v4.hiddendom.shop&type=grpc&host=pqh23v4.hiddendom.shop&alpn=h2
 vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v1-6b182f95.sirius.com.de&alpn=h2&type=tcp&headerType=none
 vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b182f95.sirius.com.de
 vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443/?type=xhttp&encryption=none&flow=&security=tls&sni=4c922a45.ferrin.uk&alpn=h2&fp=firefox
@@ -57,5 +50,3 @@ vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&sni=4
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?type=grpc&security=tls&fp=edge&sni=45.145.56.78&mode=gun
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@leviko-de0840.shopingggg.ir:443?encryption=none&security=tls&sni=45.145.56.78&alpn=http%2F1.1&type=grpc
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@leviko-de0840.shopingggg.ir:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78
-vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@154.218.15.63:8880?sni=sg.laoyoutiao.link&type=ws&host=sg.laoyoutiao.link&path=/Telegram
-vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@154.218.15.63:8880?sni=sg.laoyoutiao.link&type=ws&host=sg.laoyoutiao.link&path=/Telegram🇨🇳&allowInsecure=0
