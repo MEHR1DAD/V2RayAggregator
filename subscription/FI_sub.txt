@@ -36,6 +36,9 @@ vless://9e769ce1-34be-4e3f-b0a6-823f30eb8f69@77.91.103.216:2082/?type=ws&encrypt
 vless://9e769ce1-34be-4e3f-b0a6-823f30eb8f69@77.91.103.216:2082?encryption=none&security=none&type=ws&path=%2F
 vless://9e769ce1-34be-4e3f-b0a6-823f30eb8f69@77.91.103.216:2082?path=%2F&security=none&encryption=none&type=ws
 vless://9e769ce1-34be-4e3f-b0a6-823f30eb8f69@77.91.103.216:2082?security=&encryption=none&type=ws
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443/?type=xhttp&encryption=none&flow=&security=tls&sni=a7db48c8.adhara.sarl&fp=firefox
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=a7db48c8.adhara.sarl&type=xhttp
+vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?security=tls&type=xhttp&packetEncoding=xudp&sni=a7db48c8.adhara.sarl&fp=firefox&mode=auto
 vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.196.203.58:443?type=xhttp&security=tls&fp=firefox&sni=a7db48c8.adhara.sarl&mode=auto
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?&security=tls&fp=chrome&sni=hy.cksurge.ir&type=tcp&headerType=none&path=%2F
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?alpn=h2%2Chttp%2F1.1&security=tls&sni=hy.cksurge.ir&type=tcp
@@ -51,6 +54,7 @@ vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&enc
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=edge&type=tcp&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&host=%2F%3F&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
@@ -66,5 +70,6 @@ vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-s
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&host=%2Fmade_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&host=/made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------made_in_star------&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=hy.cksurge.ir
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&type=tcp&packetEncoding=xudp&sni=hy.cksurge.ir&fp=edge&encryption=none
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?type=tcp&security=tls&sni=hy.cksurge.ir&fp=edge
 vmess://eyJhZGQiOiJ4cmF5dnBuLnRvcCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJlYTQzNzBlMS1iNDZhLTRiYjAtOTgyZS1kZjEzODQ1MDg3NDgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjIyNDEyIiwicHMiOiJAdnBuY2xhc2hmYSAtIDI5NlxuIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 vmess://eyJhZGQiOiJ5dHJydHAzZTY2NWIucGV5bWFucmlidmFyLnh5eiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LmJpbmcuY29tIiwiaWQiOiIxZDkwMDExMi1lYzNlLTQ1OGMtOTVmOC1kZDQ3NzAxZmRlNWYiLCJuZXQiOiJ3cyIsInBhdGgiOiIxZDkwMDExMi1lYzNlLTQ1OGMtOTVmOC1kZDQ3NzAxZmRlNWYtdm0iLCJwb3J0IjoiMjA1MiIsInBzIjoi2qnYp9mG2KfZhC7Yudi22YjYtNmI8J+RiPCfkZF2MnJheU5HX3JpYnZhcvCfkZHwn5GGIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiJ9
