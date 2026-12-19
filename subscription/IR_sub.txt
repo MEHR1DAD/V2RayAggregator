@@ -1,13 +1,13 @@
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WVZUSW85SlROTDZaMGZaOWRGWFhIdTBZOGNPTjZNTytuamFjRnltclpGbz06SWZpbDNUalRzbWduODU0M0FBTEdKSGVhUkpVYkJRQnFNWExDRk4vd1dRUT0@185.83.181.133:33940
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.125:6464
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@89.47.201.125:6464?
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464?
 vless://17a7a43e-fc4d-4bce-94df-124e54026a72@panel1.zapserver.top:53217?security=&encryption=none&headerType=none&type=tcp
 vless://17a7a43e-fc4d-4bce-94df-124e54026a72@panel1.zapserver.top:53217?type=tcp&security=none
 vless://39420bb7-5535-48fc-c56c-5c98c6eafce8@185.208.77.113:11140?encryption=none&security=none&type=ws&path=/
 vless://39420bb7-5535-48fc-c56c-5c98c6eafce8@185.208.77.113:11140?path=%2F&security=none&encryption=none&type=ws
 vless://39420bb7-5535-48fc-c56c-5c98c6eafce8@v1.mailiran.net:11140?path=/&security=none&encryption=none&type=ws
 vless://51caffd8-9a8f-47e3-a930-a4e24ba81f49@193.151.140.34:443?type=tcp&security=none
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?alpn=http%2F1.1&encryption=none&fp=random&host=uk.safebridge.ir&path=%2F&security=tls&sni=uk.safebridge.ir&type=ws
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?type=ws&security=tls&sni=uk.safebridge.ir&fp=random&alpn=http%2F1.1&host=uk.safebridge.ir&path=%2F
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?type=ws&security=tls&sni=uk.safebridge.ir&fp=random&host=uk.safebridge.ir&path=%2F
 vless://a2691bdd-7989-4e7e-9c44-302e360c021f@185.208.77.113:14040?encryption=none&security=none&fp=chrome&type=ws&path=/
 vless://a2691bdd-7989-4e7e-9c44-302e360c021f@185.208.77.113:14040?encryption=none&security=none&type=ws&path=%2F
 vless://a2691bdd-7989-4e7e-9c44-302e360c021f@185.208.77.113:14040?encryption=none&security=none&type=ws&path=/
