@@ -1,53 +1,53 @@
 {
-    "report_generated_at": "2026-12-22T14:25:01.029029+00:00",
+    "report_generated_at": "2026-12-22T20:38:05.853633+00:00",
     "stats": {
-        "total_active_configs": 61038,
+        "total_active_configs": 18360,
         "configs_by_protocol": {
-            "vmess": 52629,
-            "ss": 5598,
-            "vless": 2574,
-            "trojan": 237
+            "vmess": 11891,
+            "ss": 3919,
+            "vless": 2479,
+            "trojan": 71
         },
         "top_10_countries": [
             [
                 "US",
-                23998
-            ],
-            [
-                "CA",
-                6325
+                7248
             ],
             [
                 "GB",
-                4196
-            ],
-            [
-                "SG",
-                3636
+                1892
             ],
             [
                 "DE",
-                3305
+                1341
+            ],
+            [
+                "CA",
+                956
             ],
             [
                 "FR",
-                2768
+                935
             ],
             [
                 "NL",
-                2393
+                677
             ],
             [
-                "BE",
-                1239
+                "JP",
+                436
             ],
             [
-                "SE",
-                1191
+                "SG",
+                411
             ],
             [
-                "BR",
-                1026
+                "CH",
+                357
+            ],
+            [
+                "UA",
+                347
             ]
         ],
         "telegram_stats": {
