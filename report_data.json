@@ -1,5 +1,5 @@
 {
-    "report_generated_at": "2027-01-02T01:45:33.125898+00:00",
+    "report_generated_at": "2027-01-02T10:28:21.644223+00:00",
     "stats": {
         "total_active_configs": 3913,
         "configs_by_protocol": {
@@ -53,7 +53,7 @@
             "total_targets": 13300
         },
         "github_stats": {
-            "total_crawled_urls": 434824
+            "total_crawled_urls": 435793
         }
     }
 }
